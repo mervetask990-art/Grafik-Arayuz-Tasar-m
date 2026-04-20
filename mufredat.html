@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Müfredat — Yazılım Mühendisliği, Samsun Üniversitesi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Fraunces:ital,wght@0,700;0,800;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="nav-toggle" class="hamburger-toggle" />
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <img src="img/samu_logo.png" alt="SAMÜ Logo" />
+          <div class="logo-text">
+            <span class="logo-dept">Yazılım Mühendisliği</span>
+            <span class="logo-uni">Samsun Üniversitesi</span>
+          </div>
+        </a>
+        <label for="nav-toggle" class="hamburger-label">
+          <span></span><span></span><span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+          <li><a href="bolum.html" class="nav-link">Bölüm</a></li>
+          <li><a href="mufredat.html" class="nav-link active">Müfredat</a></li>
+          <li>
+            <a href="akademisyenler.html" class="nav-link">Akademisyenler</a>
+          </li>
+          <li><a href="arastirma.html" class="nav-link">Araştırma</a></li>
+          <li>
+            <a href="laboratuvarlar.html" class="nav-link">Laboratuvarlar</a>
+          </li>
+          <li>
+            <a href="ogrenci-hayati.html" class="nav-link">Öğrenci Hayatı</a>
+          </li>
+          <li><a href="haberler.html" class="nav-link">Haberler</a></li>
+          <li><a href="mezunlar.html" class="nav-link">Mezunlar</a></li>
+          <li><a href="iletisim.html" class="nav-link nav-cta">İletişim</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div
+        class="ph-bg"
+        style="background: linear-gradient(135deg, #fef3c7 0%, #ecfdf5 100%)"
+      ></div>
+      <div class="container">
+        <div class="section-tag">Eğitim</div>
+        <h1 class="page-title">
+          Müfredat &amp;<br /><span class="gradient-text">Ders Programı</span>
+        </h1>
+        <p class="page-subtitle">
+          4 yıllık kapsamlı, endüstri odaklı yazılım mühendisliği eğitimi.
+        </p>
+      </div>
+    </div>
+
+    <div class="container page-content">
+  
+      <div class="curriculum-tabs-wrapper">
+        <input type="radio" name="curriculum-tab" id="tab-y1" checked />
+        <input type="radio" name="curriculum-tab" id="tab-y2" />
+        <input type="radio" name="curriculum-tab" id="tab-y3" />
+        <input type="radio" name="curriculum-tab" id="tab-y4" />
+
+        <div class="tab-labels">
+          <label for="tab-y1" class="tab-label label-y1">1. Yıl</label>
+          <label for="tab-y2" class="tab-label label-y2">2. Yıl</label>
+          <label for="tab-y3" class="tab-label label-y3">3. Yıl</label>
+          <label for="tab-y4" class="tab-label label-y4">4. Yıl</label>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-content" id="panel-y1">
+            <div class="semester-grid">
+              <div class="semester-box">
+                <h3>Güz Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">ATI101</span
+                    ><span class="course-name"
+                      >Atatürk İlkeleri ve İnkılap Tarihi I</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">FİZ101</span
+                    ><span class="course-name">Fizik I</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">İSG111</span
+                    ><span class="course-name">İş Sağlığı ve Güvenliği I</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">MAT101</span
+                    ><span class="course-name">Matematik I</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">TDI101</span
+                    ><span class="course-name">Türk Dili I</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YDİ101</span
+                    ><span class="course-name">Yabancı Dil I</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM101</span
+                    ><span class="course-name">Programlamaya Giriş I</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM103</span
+                    ><span class="course-name"
+                      >Yazılım Mühendisliğine Giriş</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM105</span
+                    ><span class="course-name">Algoritma Tasarımı</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM107</span
+                    ><span class="course-name"
+                      >Bilgisayar Bilimlerine Giriş</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="semester-box">
+                <h3>Bahar Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">ATI102</span
+                    ><span class="course-name"
+                      >Atatürk İlkeleri ve İnkılap Tarihi II</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">FİZ102</span
+                    ><span class="course-name">Fizik II</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">İSG112</span
+                    ><span class="course-name">İş Sağlığı ve Güvenliği II</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">MAT102</span
+                    ><span class="course-name">Matematik II</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">MAT104</span
+                    ><span class="course-name">Ayrık Matematik</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">MÜH102</span
+                    ><span class="course-name"
+                      >Mühendislikte Sosyal Konular</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">TDI102</span
+                    ><span class="course-name">Türk Dili II</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YDİ102</span
+                    ><span class="course-name">Yabancı Dil II</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM102</span
+                    ><span class="course-name">Programlamaya Giriş II</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM104</span
+                    ><span class="course-name"
+                      >Bilgisayar Mimarisi ve Organizasyonu</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="panel-y2">
+            <div class="semester-grid">
+              <div class="semester-box">
+                <h3>Güz Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">MAT203</span
+                    ><span class="course-name">Lineer Cebir</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">OBDE201</span
+                    ><span class="course-name"
+                      >Bilimin Doğası ve Eleştirel Düşünce</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">OYDİ201</span
+                    ><span class="course-name">Akademik İngilizce I</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM201</span
+                    ><span class="course-name"
+                      >Yazılım Tasarımı ve Modelleme</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM203</span
+                    ><span class="course-name">Nesne Yönelimli Programlama</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM205</span
+                    ><span class="course-name"
+                      >Nesne Yönelimli Programlama Lab.</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM207</span
+                    ><span class="course-name">Mantık Devreleri</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM209</span
+                    ><span class="course-name">Sayısal Görüntü İşleme</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="semester-box">
+                <h3>Bahar Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">MAT204</span
+                    ><span class="course-name">Diferansiyel Denklemler</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">OYDİ202</span
+                    ><span class="course-name">Akademik İngilizce II</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">STJ100</span
+                    ><span class="course-name">Staj I</span
+                    ><span class="course-credit">10 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM202</span
+                    ><span class="course-name"
+                      >Veri Yapıları ve Algoritmalar</span
+                    ><span class="course-credit">5 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM204</span
+                    ><span class="course-name"
+                      >Veri Yapıları ve Algoritmalar Lab.</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM206</span
+                    ><span class="course-name">Olasılık ve İstatistik</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM208</span
+                    ><span class="course-name">Grafik Arayüz Tasarımı</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM210</span
+                    ><span class="course-name"
+                      >Araştırma Yöntemleri ve Etik</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="panel-y3">
+            <div class="semester-grid">
+              <div class="semester-box">
+                <h3>Güz Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">MAT301</span
+                    ><span class="course-name">Numerik Yöntemler</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">OYDİ301</span
+                    ><span class="course-name">Akademik İngilizce III</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM301</span
+                    ><span class="course-name">Yazılım Gerçekleme ve Test</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM303</span
+                    ><span class="course-name"
+                      >Bilgisayar Ağları ve Veri İletişimi</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM305</span
+                    ><span class="course-name"
+                      >Veri Tabanı ve Yönetim Sistemleri Lab.</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM307</span
+                    ><span class="course-name"
+                      >Veri Tabanı ve Yönetim Sistemleri</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM309</span
+                    ><span class="course-name">Web Programlama</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">OSD301</span
+                    ><span class="course-name"
+                      >Ortak Seçmeli Ders Havuzu (1)</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">YZMSEÇ005</span
+                    ><span class="course-name"
+                      >Mesleki Seçmeli Ders Havuzu (1)</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="semester-box">
+                <h3>Bahar Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">OYDİ302</span
+                    ><span class="course-name">Akademik İngilizce IV</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">STJ200</span
+                    ><span class="course-name">Staj II</span
+                    ><span class="course-credit">10 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM302</span
+                    ><span class="course-name"
+                      >Mikroişlemciler ve Programlama</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM304</span
+                    ><span class="course-name">Mobil Uygulama Geliştirme</span
+                    ><span class="course-credit">4 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM306</span
+                    ><span class="course-name">İşletim Sistemleri</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM308</span
+                    ><span class="course-name">Yapay Zeka</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item">
+                    <span class="course-code">YZM310</span
+                    ><span class="course-name">Bitirme Projesi I</span
+                    ><span class="course-credit">2 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">OSD302</span
+                    ><span class="course-name"
+                      >Ortak Seçmeli Ders Havuzu (1)</span
+                    ><span class="course-credit">3 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">YZMSEÇ006</span
+                    ><span class="course-name"
+                      >Mesleki Seçmeli Ders Havuzu (2)</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="panel-y4">
+            <div class="semester-grid">
+              <div class="semester-box">
+                <h3>Güz Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">YZM401</span
+                    ><span class="course-name">Bitirme Projesi II</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">YZMSEÇ007</span
+                    ><span class="course-name"
+                      >Mesleki Seçmeli Ders Havuzu (4)</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="semester-box">
+                <h3>Bahar Dönemi</h3>
+                <div class="course-list">
+                  <div class="course-item">
+                    <span class="course-code">YZM402</span
+                    ><span class="course-name">İşletmede Mesleki Eğitim</span
+                    ><span class="course-credit">30 AKTS</span>
+                  </div>
+                  <div class="course-item secmeli">
+                    <span class="course-code">YZMSEÇ008</span
+                    ><span class="course-name"
+                      >Mesleki Seçmeli Ders Havuzu (5)</span
+                    ><span class="course-credit">6 AKTS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom: 4px">
+              <img
+                src="img/samu_logo.png"
+                alt="SAMÜ Logo"
+                style="width: 40px; height: 40px; border-radius: 8px"
+              />
+              <div class="logo-text">
+                <span class="logo-dept">Yazılım Mühendisliği</span>
+                <span class="logo-uni">Samsun Üniversitesi</span>
+              </div>
+            </div>
+            <p>
+              Teknolojinin öncülerini yetiştiriyoruz.<br />Geleceği birlikte
+              inşa ediyoruz.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Hızlı Erişim</h4>
+            <ul>
+              <li><a href="bolum.html">Bölüm Hakkında</a></li>
+              <li><a href="mufredat.html">Müfredat</a></li>
+              <li><a href="akademisyenler.html">Akademisyenler</a></li>
+              <li><a href="arastirma.html">Araştırma</a></li>
+              <li><a href="laboratuvarlar.html">Laboratuvarlar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Öğrenci</h4>
+            <ul>
+              <li><a href="#">Öğrenci Bilgi Sistemi</a></li>
+              <li><a href="#">E-Posta Girişi</a></li>
+              <li><a href="#">Kütüphane</a></li>
+              <li><a href="ogrenci-hayati.html">Kulüpler</a></li>
+              <li><a href="haberler.html">Haberler</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>İletişim</h4>
+            <ul>
+              <li>muhendislik@samsun.edu.tr</li>
+              <li>+90 (362) 313 0055</li>
+              <li>Ballıca / Samsun, 55420</li>
+              <li><a href="iletisim.html">İletişim Formu</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >&#x00A9; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm hakları
+            saklıdır.</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

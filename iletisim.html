@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim — Yazılım Mühendisliği, Samsun Üniversitesi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Fraunces:ital,wght@0,700;0,800;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="nav-toggle" class="hamburger-toggle" />
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo"
+          ><img src="img/samu_logo.png" alt="SAMÜ Logo" />
+          <div class="logo-text">
+            <span class="logo-dept">Yazılım Mühendisliği</span
+            ><span class="logo-uni">Samsun Üniversitesi</span>
+          </div></a
+        >
+        <label for="nav-toggle" class="hamburger-label"
+          ><span></span><span></span><span></span
+        ></label>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+          <li><a href="bolum.html" class="nav-link">Bölüm</a></li>
+          <li><a href="mufredat.html" class="nav-link">Müfredat</a></li>
+          <li>
+            <a href="akademisyenler.html" class="nav-link">Akademisyenler</a>
+          </li>
+          <li><a href="arastirma.html" class="nav-link">Araştırma</a></li>
+          <li>
+            <a href="laboratuvarlar.html" class="nav-link">Laboratuvarlar</a>
+          </li>
+          <li>
+            <a href="ogrenci-hayati.html" class="nav-link">Öğrenci Hayatı</a>
+          </li>
+          <li><a href="haberler.html" class="nav-link">Haberler</a></li>
+          <li><a href="mezunlar.html" class="nav-link">Mezunlar</a></li>
+          <li>
+            <a href="iletisim.html" class="nav-link nav-cta active">İletişim</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div
+        class="ph-bg"
+        style="background: linear-gradient(135deg, #e8f0fd 0%, #fef3c7 100%)"
+      ></div>
+      <div class="container">
+        <div class="section-tag">İletişim</div>
+        <h1 class="page-title">
+          Bize<br /><span class="gradient-text">Ulaşın</span>
+        </h1>
+      </div>
+    </div>
+
+    <div class="container page-content">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>İletişim Bilgileri</h2>
+          <div class="contact-item">
+            <div class="ci-icon">&#x1F4CD;</div>
+            <div>
+              <strong>Adres</strong>
+              <p>
+                Samsun Üniversitesi, Mühendislik Fakültesi<br />Yazılım
+                Mühendisliği Bölümü<br />Ballıca / Samsun, 55420
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">&#x1F4DE;</div>
+            <div>
+              <strong>Telefon</strong>
+              <p>+90 (362) 313 0055</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">&#x2709;</div>
+            <div>
+              <strong>E-Posta</strong>
+              <p>muhendislik@samsun.edu.tr</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">&#x1F554;</div>
+            <div>
+              <strong>Ofis Saatleri</strong>
+              <p>Pazartesi – Cuma: 09:00 – 17:00</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">Twitter/X</a>
+            <a href="#" class="social-btn">LinkedIn</a>
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">YouTube</a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h2>Mesaj Gönderin</h2>
+          <form action="#" method="post">
+            <div class="form-group">
+              <label for="name">Ad Soyad</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Adınızı girin"
+                class="form-input"
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">E-Posta</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="eposta@ornek.com"
+                class="form-input"
+              />
+            </div>
+            <div class="form-group">
+              <label for="konu">Konu</label>
+              <select id="konu" name="konu" class="form-input">
+                <option>Konu Seçin</option>
+                <option>Lisans Kayıt Bilgisi</option>
+                <option>Lisansüstü Başvuru</option>
+                <option>Staj &amp; Kariyer</option>
+                <option>Araştırma İşbirliği</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mesaj">Mesaj</label>
+              <textarea
+                id="mesaj"
+                name="mesaj"
+                placeholder="Mesajınızı buraya yazın..."
+                class="form-input form-textarea"
+              ></textarea>
+            </div>
+            <button type="submit" class="form-submit">Gönder →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom: 4px">
+              <img
+                src="img/samu_logo.png"
+                alt="SAMÜ Logo"
+                style="width: 40px; height: 40px; border-radius: 8px"
+              />
+              <div class="logo-text">
+                <span class="logo-dept">Yazılım Mühendisliği</span
+                ><span class="logo-uni">Samsun Üniversitesi</span>
+              </div>
+            </div>
+            <p>
+              Teknolojinin öncülerini yetiştiriyoruz.<br />Geleceği birlikte
+              inşa ediyoruz.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Hızlı Erişim</h4>
+            <ul>
+              <li><a href="bolum.html">Bölüm Hakkında</a></li>
+              <li><a href="mufredat.html">Müfredat</a></li>
+              <li><a href="akademisyenler.html">Akademisyenler</a></li>
+              <li><a href="arastirma.html">Araştırma</a></li>
+              <li><a href="laboratuvarlar.html">Laboratuvarlar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Öğrenci</h4>
+            <ul>
+              <li><a href="#">Öğrenci Bilgi Sistemi</a></li>
+              <li><a href="#">E-Posta Girişi</a></li>
+              <li><a href="#">Kütüphane</a></li>
+              <li><a href="ogrenci-hayati.html">Kulüpler</a></li>
+              <li><a href="haberler.html">Haberler</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>İletişim</h4>
+            <ul>
+              <li>muhendislik@samsun.edu.tr</li>
+              <li>+90 (362) 313 0055</li>
+              <li>Ballıca / Samsun, 55420</li>
+              <li><a href="iletisim.html">İletişim Formu</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >&#x00A9; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm hakları
+            saklıdır.</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

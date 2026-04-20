@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Sayfa — Yazılım Mühendisliği, Samsun Üniversitesi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Fraunces:ital,wght@0,700;0,800;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .float-card {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(15, 23, 42, 0.75);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 14px;
+        padding: 12px 18px;
+        min-width: 190px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      }
+      .fc-icon {
+        font-size: 22px;
+        flex-shrink: 0;
+      }
+      .fc-title {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+        color: #ffffff ;
+        line-height: 1.3;
+      }
+      .fc-sub {
+        display: block;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.6) ;
+        margin-top: 2px;
+      }
+
+      .card-top {
+        position: absolute;
+        top: 8%;
+        left: -30px;
+      }
+     
+      .card-bottom {
+        position: absolute;
+        bottom: 8%;
+        right: -30px;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <input type="checkbox" id="nav-toggle" class="hamburger-toggle" />
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <img src="img/samu_logo.png" alt="SAMÜ Logo" />
+          <div class="logo-text">
+            <span class="logo-dept">Yazılım Mühendisliği</span>
+            <span class="logo-uni">Samsun Üniversitesi</span>
+          </div>
+        </a>
+        <label for="nav-toggle" class="hamburger-label">
+          <span></span><span></span><span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Ana Sayfa</a></li>
+          <li><a href="bolum.html" class="nav-link">Bölüm</a></li>
+          <li><a href="mufredat.html" class="nav-link">Müfredat</a></li>
+          <li>
+            <a href="akademisyenler.html" class="nav-link">Akademisyenler</a>
+          </li>
+          <li><a href="arastirma.html" class="nav-link">Araştırma</a></li>
+          <li>
+            <a href="laboratuvarlar.html" class="nav-link">Laboratuvarlar</a>
+          </li>
+          <li>
+            <a href="ogrenci-hayati.html" class="nav-link">Öğrenci Hayatı</a>
+          </li>
+          <li><a href="haberler.html" class="nav-link">Haberler</a></li>
+          <li><a href="mezunlar.html" class="nav-link">Mezunlar</a></li>
+          <li><a href="iletisim.html" class="nav-link nav-cta">İletişim</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb orb1"></div>
+        <div class="hero-orb orb2"></div>
+        <div class="hero-orb orb3"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            2025–2026 Akademik Yılı Kayıtları Açık
+          </div>
+          <h1 class="hero-title">
+            Geleceğin<br />
+            <span class="gradient-text" id="typed-word">Yazılım</span><br />
+            Mühendislerini<br />
+            Yetiştiriyoruz
+          </h1>
+          <p class="hero-desc">
+            Samsun Üniversitesi Yazılım Mühendisliği Bölümü olarak; yapay zeka,
+            siber güvenlik ve bulut teknolojilerinde lider mühendisler
+            yetiştiriyoruz.
+          </p>
+          <div class="hero-actions">
+            <a href="bolum.html" class="btn-primary">Bölümü Keşfet</a>
+            <a href="mufredat.html" class="btn-ghost">Müfredata Bak</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">500+</span
+              ><span class="stat-label">Mezun</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">15</span
+              ><span class="stat-label">Akademisyen</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">%94</span
+              ><span class="stat-label">İstihdam</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="window-bar">
+              <div class="win-dot red"></div>
+              <div class="win-dot yellow"></div>
+              <div class="win-dot green"></div>
+              <span class="win-title">main.py</span>
+            </div>
+            <div class="code-body">
+              <div class="code-lines-wrap">
+                <div class="line-numbers" aria-hidden="true">
+                  1<br />2<br />3<br />4<br />5<br />6<br />7<br />8<br />9<br />10<br />11<br />12
+                </div>
+                <div class="line-content">
+                  <div class="code-line">
+                    <span class="kw">class</span>
+                    <span class="cl">SoftwareEngineer</span>:
+                  </div>
+                  <div class="code-line indent">
+                    <span class="kw">def</span>
+                    <span class="fn">__init__</span>(<span class="cl">self</span
+                    >):
+                  </div>
+                  <div class="code-line indent2">
+                    <span class="cl">self</span>.skills = [
+                  </div>
+                  <div class="code-line indent3">
+                    <span class="str">"Python"</span>,
+                    <span class="str">"AI/ML"</span>,
+                  </div>
+                  <div class="code-line indent3">
+                    <span class="str">"Cloud"</span>,
+                    <span class="str">"DevOps"</span>
+                  </div>
+                  <div class="code-line indent2">]</div>
+                  <div class="code-line indent2">
+                    <span class="cl">self</span>.passion =
+                    <span class="str">"∞"</span>
+                  </div>
+                  <div class="code-line">&nbsp;</div>
+                  <div class="code-line indent">
+                    <span class="kw">def</span>
+                    <span class="fn">build_future</span>(<span class="cl"
+                      >self</span
+                    >):
+                  </div>
+                  <div class="code-line indent2">
+                    <span class="kw">return</span>
+                    <span class="str">"Innovation &#x1F680;"</span>
+                  </div>
+                  <div class="code-line">&nbsp;</div>
+                  <div class="code-line">
+                    <span class="cm"># Samsun Üniversitesi &#x1F499;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+       
+          <div class="float-card card-top">
+            <div class="fc-icon">&#x1F3AF;</div>
+            <div class="fc-info">
+              <span class="fc-title">%100 Proje Odaklı</span>
+              <span class="fc-sub">Gerçek dünya deneyimi</span>
+            </div>
+          </div>
+
+          
+          <div class="float-card card-bottom">
+            <div class="fc-icon">&#x1F64F;</div>
+            <div class="fc-info">
+              <span class="fc-title">50+ Sektör Partneri</span>
+              <span class="fc-sub">Staj &amp; kariyer fırsatı</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="features-strip">
+      <div class="container">
+        <div class="features-grid">
+          <a href="mufredat.html" class="feature-card">
+            <div class="feat-icon">&#x26A1;</div>
+            <h3>Güçlü Müfredat</h3>
+            <p>
+              Endüstrinin beklentilerine göre sürekli güncellenen, uygulamalı
+              ders programı.
+            </p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="arastirma.html" class="feature-card">
+            <div class="feat-icon">&#x1F489;</div>
+            <h3>Aktif Araştırma</h3>
+            <p>
+              YZ, siber güvenlik ve büyük veri alanlarında TÜBİTAK destekli
+              projeler.
+            </p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="laboratuvarlar.html" class="feature-card">
+            <div class="feat-icon">&#x1F5A5;</div>
+            <h3>Modern Lablar</h3>
+            <p>En son teknoloji ekipmanlarla donatılmış 6 özel laboratuvar.</p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="mezunlar.html" class="feature-card">
+            <div class="feat-icon">&#x1F30D;</div>
+            <h3>Güçlü Mezun Ağı</h3>
+            <p>
+              Google, Microsoft, ASELSAN gibi dev şirketlerde çalışan mezunlar.
+            </p>
+            <span class="feat-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="programs-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Programlar</div>
+          <h2 class="section-title">Kariyer Yolunuzu<br />Seçin</h2>
+          <p class="section-desc">
+            Lisans'tan doktoraya geniş bir eğitim yelpazesi sunuyoruz.
+          </p>
+        </div>
+        <div class="programs-grid">
+          <div class="program-card featured">
+            <div class="prog-badge">En Popüler</div>
+            <div class="prog-icon">&#x1F393;</div>
+            <h3>Lisans Programı</h3>
+            <p>
+              4 yıllık kapsamlı yazılım mühendisliği eğitimi. Endüstri
+              sertifikasyonları dahil.
+            </p>
+            <ul class="prog-features">
+              <li>✓ 240 AKTS Kredi</li>
+              <li>✓ 1 Yıl Zorunlu Staj</li>
+              <li>✓ Capstone Proje</li>
+              <li>✓ Çift Anadal İmkânı</li>
+            </ul>
+            <a href="mufredat.html" class="btn-primary">Detaylar</a>
+          </div>
+          <div class="program-card">
+            <div class="prog-icon">&#x1F4CA;</div>
+            <h3>Yüksek Lisans</h3>
+            <p>
+              Uzmanlaşmak istediğiniz alanda derinlemesine araştırma imkânı.
+            </p>
+            <ul class="prog-features">
+              <li>✓ Tezli / Tezsiz</li>
+              <li>✓ Yarı Zamanlı Seçenek</li>
+              <li>✓ Burs İmkânları</li>
+            </ul>
+            <a href="mufredat.html" class="btn-secondary">Detaylar</a>
+          </div>
+          <div class="program-card">
+            <div class="prog-icon">&#x1F52D;</div>
+            <h3>Doktora</h3>
+            <p>Akademik kariyer ve ileri araştırma için doktora programı.</p>
+            <ul class="prog-features">
+              <li>✓ Araştırma Asistanlığı</li>
+              <li>✓ Uluslararası Konferanslar</li>
+              <li>✓ Yayın Desteği</li>
+            </ul>
+            <a href="mufredat.html" class="btn-secondary">Detaylar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="news-teaser">
+      <div class="container">
+        <div class="nt-header">
+          <div>
+            <div class="section-tag">Son Gelişmeler</div>
+            <h2 class="section-title">Haberler &amp; Duyurular</h2>
+          </div>
+          <a
+            href="haberler.html"
+            class="btn-secondary"
+            style="align-self: center; white-space: nowrap"
+            >Tümünü Gör →</a
+          >
+        </div>
+
+        <div class="announce-news-grid">
+         
+          <div class="idx-panel">
+            <div class="idx-panel-head">
+              <div class="idx-panel-icon idx-duyuru-icon">&#x1F4A1;</div>
+              <h3 class="idx-panel-title">Duyurular</h3>
+              <a href="haberler.html" class="idx-more-link">Tümü &rsaquo;</a>
+            </div>
+
+            <a href="haberler.html" class="idx-duy-item">
+              <div class="idx-duy-left">
+                <div class="idx-duy-symbol">&#x1F4A1;</div>
+                <span class="idx-duy-tarih">04<br />NİS</span>
+              </div>
+              <div class="idx-duy-body">
+                <strong
+                  >2025-2026 Bahar Dönemi Yüksek Lisans Ara Sınav
+                  Takvimi</strong
+                >
+                <p>
+                  2025-2026 Eğitim Öğretim Yılı Bahar Dönemi Yüksek Lisans Ara
+                  Sınav Takvimi için tıklayınız.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-duy-item">
+              <div class="idx-duy-left">
+                <div class="idx-duy-symbol">&#x1F4A1;</div>
+                <span class="idx-duy-tarih">15<br />MAR</span>
+              </div>
+              <div class="idx-duy-body">
+                <strong
+                  >[GÜNCELLENDİ] 2025-2026 Bahar Dönemi Lisans Ara Sınav
+                  Takvimi</strong
+                >
+                <p>
+                  Son güncelleme: MYAZ214 Yazılım Tasarımı ve Mimarisi dersi ara
+                  sınav bilgisi eklendi.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-duy-item">
+              <div class="idx-duy-left">
+                <div class="idx-duy-symbol">&#x1F4A1;</div>
+                <span class="idx-duy-tarih">06<br />ŞUB</span>
+              </div>
+              <div class="idx-duy-body">
+                <strong
+                  >2025-2026 Bahar Dönemi Yüksek Lisans Ders Programı</strong
+                >
+                <p>
+                  2025-2026 Eğitim Öğretim Yılı Bahar Dönemi Yüksek Lisans Ders
+                  Programı için tıklayınız.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-duy-item">
+              <div class="idx-duy-left">
+                <div class="idx-duy-symbol">&#x1F4A1;</div>
+                <span class="idx-duy-tarih">06<br />ŞUB</span>
+              </div>
+              <div class="idx-duy-body">
+                <strong>2025-2026 Bahar Dönemi Lisans Ders Programı</strong>
+                <p>
+                  2025-2026 Eğitim Öğretim Yılı Bahar Dönemi Lisans Ders
+                  Programı için tıklayınız.
+                </p>
+              </div>
+            </a>
+          </div>
+
+         
+          <div class="idx-panel">
+            <div class="idx-panel-head">
+              <div class="idx-panel-icon idx-haber-icon">&#x1F4DD;</div>
+              <h3 class="idx-panel-title">Haberler</h3>
+              <a href="haberler.html" class="idx-more-link">Tümü &rsaquo;</a>
+            </div>
+
+            <a href="haberler.html" class="idx-hab-item">
+              <div class="idx-hab-thumb" style="background: var(--grad-main)">
+                <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="22"
+                    height="18"
+                    rx="2.5"
+                    stroke="rgba(255,255,255,0.8)"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <line
+                    x1="7"
+                    y1="10"
+                    x2="21"
+                    y2="10"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="14"
+                    x2="21"
+                    y2="14"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="18"
+                    x2="15"
+                    y2="18"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                </svg>
+              </div>
+              <div class="idx-hab-body">
+                <span class="idx-hab-date">16 Nisan 2026 · Perşembe</span>
+                <strong
+                  >Prof. Dr. Zafer CÖMERT Fakülte Dekanlığına Atandı</strong
+                >
+                <p>
+                  Bölümümüz öğretim üyesi YÖK kararıyla Bilgisayar ve Bilişim
+                  Bilimleri Fakültesi Dekanlığına atandı.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-hab-item">
+              <div class="idx-hab-thumb" style="background: var(--grad-cool)">
+                <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="22"
+                    height="18"
+                    rx="2.5"
+                    stroke="rgba(255,255,255,0.8)"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <line
+                    x1="7"
+                    y1="10"
+                    x2="21"
+                    y2="10"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="14"
+                    x2="21"
+                    y2="14"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="18"
+                    x2="15"
+                    y2="18"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                </svg>
+              </div>
+              <div class="idx-hab-body">
+                <span class="idx-hab-date">26 Mart 2026 · Perşembe</span>
+                <strong>Profesörlük Tebriği — Zafer CÖMERT</strong>
+                <p>
+                  Bölümümüz öğretim üyesi Doç. Dr. Zafer CÖMERT Profesörlük
+                  unvanını aldı.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-hab-item">
+              <div
+                class="idx-hab-thumb"
+                style="
+                  background: linear-gradient(
+                    135deg,
+                    var(--teal) 0%,
+                    #0f766e 100%
+                  );
+                "
+              >
+                <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="22"
+                    height="18"
+                    rx="2.5"
+                    stroke="rgba(255,255,255,0.8)"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <line
+                    x1="7"
+                    y1="10"
+                    x2="21"
+                    y2="10"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="14"
+                    x2="21"
+                    y2="14"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="18"
+                    x2="15"
+                    y2="18"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                </svg>
+              </div>
+              <div class="idx-hab-body">
+                <span class="idx-hab-date">10 Şubat 2026 · Salı</span>
+                <strong
+                  >Arş. Gör. Ferhat Arat'tan TÜBİTAK Proje Başarısı</strong
+                >
+                <p>
+                  "Blokzincir Temelli Risk Analizi ve Tehdit Modelleme" projesi
+                  TÜBİTAK desteği kazandı.
+                </p>
+              </div>
+            </a>
+
+            <a href="haberler.html" class="idx-hab-item">
+              <div
+                class="idx-hab-thumb"
+                style="
+                  background: linear-gradient(
+                    135deg,
+                    var(--blue) 0%,
+                    #1d4ed8 100%
+                  );
+                "
+              >
+                <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="22"
+                    height="18"
+                    rx="2.5"
+                    stroke="rgba(255,255,255,0.8)"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <line
+                    x1="7"
+                    y1="10"
+                    x2="21"
+                    y2="10"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="14"
+                    x2="21"
+                    y2="14"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                  <line
+                    x1="7"
+                    y1="18"
+                    x2="15"
+                    y2="18"
+                    stroke="rgba(255,255,255,0.5)"
+                    stroke-width="1.2"
+                  />
+                </svg>
+              </div>
+              <div class="idx-hab-body">
+                <span class="idx-hab-date">03 Şubat 2026 · Salı</span>
+                <strong
+                  >Dr. Öğr. Üyesi Muammer Türkoğlu'ndan TÜBİTAK Başarısı</strong
+                >
+                <p>
+                  "Yapay Zeka Destekli Akıllı Sistem" projesi TÜBİTAK desteği
+                  kazandı.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      /* ── Index Haberler & Duyurular CSS ── */
+      .announce-news-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        margin-top: 8px;
+        margin-bottom: 64px;
+      }
+      .idx-panel {
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+      }
+      .idx-panel-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 20px;
+        border-bottom: 1.5px solid var(--border);
+        background: var(--surface2);
+      }
+      .idx-panel-icon {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+      .idx-duyuru-icon {
+        background: var(--blue-xlt);
+      }
+      .idx-haber-icon {
+        background: var(--teal-xlt);
+      }
+      .idx-panel-title {
+        margin: 0;
+        flex: 1;
+        font-family: "Fraunces", serif;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .idx-more-link {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--blue);
+        text-decoration: none;
+        padding: 4px 10px;
+        border-radius: 7px;
+        background: var(--blue-xlt);
+        transition: background 0.15s;
+      }
+      .idx-more-link:hover {
+        background: var(--blue);
+        color: #fff;
+      }
+      /* Duyuru satırı */
+      .idx-duy-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 13px 20px;
+        border-bottom: 1px solid var(--border);
+        text-decoration: none;
+        color: inherit;
+        transition: background 0.15s;
+      }
+      .idx-duy-item:last-child {
+        border-bottom: none;
+      }
+      .idx-duy-item:hover {
+        background: var(--surface2);
+      }
+      .idx-duy-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        flex-shrink: 0;
+      }
+      .idx-duy-symbol {
+        width: 34px;
+        height: 34px;
+        background: var(--blue-xlt);
+        border-radius: 9px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+      }
+      .idx-duy-tarih {
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--blue);
+        text-align: center;
+        line-height: 1.3;
+      }
+      .idx-duy-body strong {
+        display: block;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.45;
+        margin-bottom: 3px;
+      }
+      .idx-duy-body p {
+        margin: 0;
+        font-size: 11px;
+        color: var(--text3);
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      /* Haber satırı */
+      .idx-hab-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 13px 20px;
+        border-bottom: 1px solid var(--border);
+        text-decoration: none;
+        color: inherit;
+        transition: background 0.15s;
+      }
+      .idx-hab-item:last-child {
+        border-bottom: none;
+      }
+      .idx-hab-item:hover {
+        background: var(--surface2);
+      }
+      .idx-hab-thumb {
+        width: 58px;
+        height: 58px;
+        border-radius: var(--radius-sm);
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .idx-hab-date {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--teal);
+        margin-bottom: 3px;
+      }
+      .idx-hab-body strong {
+        display: block;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.45;
+        margin-bottom: 3px;
+      }
+      .idx-hab-body p {
+        margin: 0;
+        font-size: 11px;
+        color: var(--text3);
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      @media (max-width: 768px) {
+        .announce-news-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom: 4px">
+              <img
+                src="img/samu_logo.png"
+                alt="SAMÜ Logo"
+                style="width: 40px; height: 40px; border-radius: 8px"
+              />
+              <div class="logo-text">
+                <span class="logo-dept">Yazılım Mühendisliği</span>
+                <span class="logo-uni">Samsun Üniversitesi</span>
+              </div>
+            </div>
+            <p>
+              Teknolojinin öncülerini yetiştiriyoruz.<br />Geleceği birlikte
+              inşa ediyoruz.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Hızlı Erişim</h4>
+            <ul>
+              <li><a href="bolum.html">Bölüm Hakkında</a></li>
+              <li><a href="mufredat.html">Müfredat</a></li>
+              <li><a href="akademisyenler.html">Akademisyenler</a></li>
+              <li><a href="arastirma.html">Araştırma</a></li>
+              <li><a href="laboratuvarlar.html">Laboratuvarlar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Öğrenci</h4>
+            <ul>
+              <li><a href="#">Öğrenci Bilgi Sistemi</a></li>
+              <li><a href="#">E-Posta Girişi</a></li>
+              <li><a href="#">Kütüphane</a></li>
+              <li><a href="ogrenci-hayati.html">Kulüpler</a></li>
+              <li><a href="haberler.html">Haberler</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>İletişim</h4>
+            <ul>
+              <li>muhendislik@samsun.edu.tr</li>
+              <li>+90 (362) 313 0055</li>
+              <li>Ballıca / Samsun, 55420</li>
+              <li><a href="iletisim.html">İletişim Formu</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >&#x00A9; 2026 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm hakları
+            saklıdır.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const words = [
+        "Yazılım",
+        "Yapay Zeka",
+        "Siber Güvenlik",
+        "Robotik",
+        "Veri Bilimi",
+        "Uzay Teknolojileri",
+      ];
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+      const el = document.getElementById("typed-word");
+
+      function type() {
+        const current = words[wordIndex];
+        if (isDeleting) {
+          el.textContent = current.substring(0, charIndex--);
+        } else {
+          el.textContent = current.substring(0, charIndex++);
+        }
+
+        let delay = isDeleting ? 60 : 100;
+
+        if (!isDeleting && charIndex > current.length) {
+          delay = 1800;
+          isDeleting = true;
+        } else if (isDeleting && charIndex < 0) {
+          isDeleting = false;
+          wordIndex = (wordIndex + 1) % words.length;
+          charIndex = 0;
+          delay = 300;
+        }
+
+        setTimeout(type, delay);
+      }
+
+      document.addEventListener("DOMContentLoaded", type);
+    </script>
+  </body>
+</html>
